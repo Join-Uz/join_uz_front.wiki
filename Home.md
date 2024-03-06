@@ -10,7 +10,7 @@
 | :ambulance: `:ambulance:`    | !HOTPIX     | 급하게 치명적인 버그를 고쳐야하는 경우|
 | :recycle:  `:recycle:`        | Refactor | 코드 리팩토링                                         |
 | :memo:    `:memo:`         | Docs     | 문서 수정                                             |
-| :package:  `:package:`   | Chore    | 빌드 업무, 패키지 매니저, 패키지 관지라 구성 등 수정            |
+| :package:  `:package:`   | Chore    | 빌드 업무, 패키지 매니저 구성 등 수정            |
 | :rotating_light:  `:rotating_light:` | Lint     | eslintrc 수정 및 린트 에러 수정                       |
 | :rocket:   `:rocket:`   | Deploy   | 빌드 및 배포 작업                                     |
 | :white_check_mark: `:white_check_mark:` | Test     | 테스트 코드, 리팩토링 테스트 코드 추가                   |
